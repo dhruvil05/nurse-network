@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reset password</title>           
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">                 
+    </head>
+    <body style="margin: 0; box-sizing: border-box;">
+        <table style="max-width: 800px; width:100%; border-collapse: collapse;background-color: #E9F6FF;">
+            <tbody style="width: 100%;">
+                <tr>
+                    <td style="width: 100%;text-align: center;padding: 30px;"><img src="{{ asset('public/images/mail/photo_defaults.jpg') }}" alt=""></td>
+                </tr>
+                <tr>
+                    <td style="width: 100%;text-align: center;background: #107BBF;padding: 64px 0 0;"><h1 style="color: #FFF;font-family: Montserrat;font-size: 40px;font-weight: 700;line-height: 1;margin: 0;padding-bottom:68px;">Reset password</h1><span style="width: calc(100% - 100px);height: 100px;background: #fff;display: inline-block;vertical-align: bottom;border-radius:16px 16px 0 0;"></span></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;padding:0 50px 68px">
+                        <table style="width:100%;border-collapse: collapse;max-width: 100%;background-color: #fff;border-radius: 0 0 16px 16px;">
+                            <tbody style="width: 100%;">
+                                <tr>
+                                    <td style="text-align: center; padding: 0px 0px 41px;"><img style="max-width: 400px;width: 100%;" src="{{ asset('public/images/mail/reset-password-vector.png')}}" alt=""></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0 46px 24px;"><h2 style="color: #1A1E22;font-family: Montserrat;font-size: 24px;font-weight: 700;line-height: 1.3;margin: 0;">Hello, {{$text ?? 'User'}}</h2></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0 46px 50px;"><p style="color: #3F3F3F;font-family: Montserrat;font-size: 20px;font-weight: 500;line-height: 1.5;letter-spacing: 0.4px;margin: 0;"> <b>New Password : </b> {{$password ?? "-"}}</p></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0 46px 50px;"><p style="color: #3F3F3F;font-family: Montserrat;font-size: 20px;font-weight: 500;line-height: 1.5;letter-spacing: 0.4px;margin: 0;">You recently requested to reset your password for your account. <b>New password is set.</b></p></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0 46px 50px; text-align: center;"><a href="{{ url('/login') }}" style="cursor: pointer;border-radius: 6px;background: #107BBF;color: #FFF;font-family: Montserrat;font-size: 20px;font-weight: 600;line-height: 1.5;padding: 15px 38px;border: 0;outline: none;">Go To Portal</a></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0 46px 76px;"><p style="color: #3F3F3F;font-family: Montserrat;font-size: 20px;font-weight: 500;line-height: 1.5;letter-spacing: 0.4px;margin: 0;">If you encounter any issues or have any questions, please do not hesitate to contact our support team at <a href="mailto:nurses@tn-networks." style="color: #107BBF;">nurses@tn-networks.com</a></p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: #fff;padding: 40px 46px 45px;">
+                        <table style="width:100%;border-collapse: collapse;">
+                            <tbody style="width: 100%;">
+                                <tr>
+                                    <td style="padding: 0 0 24px;border-bottom: 1px solid #DADADA;">
+                                        <table style="width:100%;border-collapse: collapse;">
+                                            <tbody style="width: 100%;">
+                                                <tr>
+                                                    <td style="padding: 0;"><img src="{{asset('public/images/mail/tnn-logo.png')}}" alt="" style="max-width: 240px;"></td>
+                                                    <td style="text-align: right;">
+                                                        <a href="#" style="height: 32px;width: 32px;display: inline-block;border: 1px solid #3F3F3F;border-radius: 50%;text-align: center;vertical-align: middle;line-height: 35px;margin-right:16px;"><img src="{{asset('public/images/mail/facebook.png')}}" alt=""></a>
+                                                        <a href="#" style="height: 32px;width: 32px;display: inline-block;border: 1px solid #3F3F3F;border-radius: 50%;text-align: center;vertical-align: middle;line-height: 35px;margin-right:16px;"><img src="{{asset('public/images/mail/linkedin.png')}}" alt=""></a>
+                                                        <a href="#" style="height: 32px;width: 32px;display: inline-block;border: 1px solid #3F3F3F;border-radius: 50%;text-align: center;vertical-align: middle;line-height: 35px;"><img src="{{asset('public/images/mail/instagram.png')}}" alt=""></a>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 24px 0 0;"><p style="color: #3F3F3F;font-family: Montserrat;font-size: 18px;font-weight: 500;line-height: 1.5;letter-spacing: 0.4px;margin: 0;">If you have any questions or concerns, we’re here to help. Contact us via our <a href="#" style="color: #107BBF;">Help Center</a></p></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 40px 0 0;"><p style="color: #6B6B6B;font-family: Montserrat;font-size: 14px;font-weight: 500;line-height: 1.2;text-align: center;">&copy; 2024 TNN. All rights reserved </p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
